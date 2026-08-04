@@ -107,6 +107,7 @@ bank360-analytics/
 5. Open `dashboard/BANK_360.pbix` in Power BI Desktop, connect to your local PostgreSQL instance
 
 ---
+https://drive.google.com/file/d/18R0tcgV85i3oBNzsDC28YfU_okRPg27E/view?usp=sharing
 
 ## Author
 
